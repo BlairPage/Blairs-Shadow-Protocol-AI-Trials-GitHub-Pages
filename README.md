@@ -15,7 +15,7 @@ Open `index.html` in a modern desktop browser, or deploy this folder as a GitHub
 5. Set **Deploy from a branch**, choose `main` and `/(root)`, and save.
 6. Visit `https://YOUR-USERNAME.github.io/Blairs-Shadow-Protocol-AI-Trials/` once GitHub Pages finishes publishing.
 
-For the GitHub account referenced in the website links, the intended address is `https://blairyfairy.github.io/Blairs-Shadow-Protocol-AI-Trials/` after you publish it. This address is not activated by the ZIP itself.
+For the GitHub account referenced in the website links, the intended address is `https://blairpage.github.io/Blairs-Shadow-Protocol-AI-Trials/` after you publish it. This address is not activated by the ZIP itself.
 
 ## Controls
 
